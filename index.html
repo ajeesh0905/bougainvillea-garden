@@ -1,0 +1,720 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bougainvillea Garden — Café &amp; Bakes | Kollengode, Palakkad, Kerala</title>
+  <meta name="description" content="A garden pause, served fresh. Bougainvillea Garden is a garden-led café and bakehouse overlooking the paddy fields of Kollengode, Palakkad, Kerala." />
+  <link rel="icon" type="image/png" href="assets/logo-icon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- Header with Real Uploaded Crest -->
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <a href="#top" class="brand-lockup" aria-label="Bougainvillea Garden Café &amp; Bakes Home">
+        <img src="assets/logo-icon.png" alt="Bougainvillea Garden Café &amp; Bakes logo" class="brand-crest-img" />
+        <span class="brand-wordmark-group">
+          <span class="brand-wordmark">Bougainvillea</span>
+          <span class="brand-subline">Garden &middot; Café &amp; Bakes</span>
+        </span>
+      </a>
+
+      <nav aria-label="Primary Navigation">
+        <ul class="nav-links">
+          <li><a href="#story" class="nav-link">Story</a></li>
+          <li><a href="#zones" class="nav-link">The Space</a></li>
+          <li><a href="#menu" class="nav-link">Menu</a></li>
+          <li><a href="#visit" class="nav-link">Visit</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <button type="button" class="bag-btn" id="bagToggle" aria-label="Open order bag">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"></path>
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <path d="M16 10a4 4 0 0 1-8 0"></path>
+          </svg>
+          <span class="bag-label">Tray</span>
+          <span class="bag-count" id="bagCount">0</span>
+        </button>
+        <a href="#visit" class="btn btn--rose header-cta">Book a Table</a>
+        <button type="button" class="mobile-menu-toggle" id="mobileMenuToggle" aria-label="Open menu" aria-expanded="false" aria-controls="mobileNav">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><line x1="4" y1="7" x2="20" y2="7"></line><line x1="4" y1="12" x2="20" y2="12"></line><line x1="4" y1="17" x2="20" y2="17"></line></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Navigation -->
+  <div class="mobile-nav" id="mobileNav" aria-label="Mobile Navigation">
+    <div class="mobile-nav-top">
+      <span class="brand-lockup" style="color:var(--warm-paper)">
+        <img src="assets/logo-icon.png" alt="Bougainvillea Garden logo" class="brand-crest-img" />
+        <span class="brand-wordmark">Bougainvillea</span>
+      </span>
+      <button type="button" class="close-btn" id="mobileMenuClose" style="color:var(--warm-paper)" aria-label="Close navigation">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
+      </button>
+    </div>
+    <ul class="mobile-nav-list">
+      <li><a href="#story">Our Story</a></li>
+      <li><a href="#zones">Three Zones</a></li>
+      <li><a href="#pause">The Garden Pause</a></li>
+      <li><a href="#menu">The Menu</a></li>
+      <li><a href="#petal-card">Petal Card</a></li>
+      <li><a href="#visit">Visit &amp; Layout</a></li>
+    </ul>
+    <div class="mobile-nav-footer">
+      <strong>Kollengode, Palakkad, Kerala</strong>
+      <span>Open daily &middot; 9:00 AM – 8:30 PM</span>
+      <span>EV Charging &middot; Ample Parking &middot; Paddy-Field View</span>
+    </div>
+  </div>
+
+  <main id="top">
+    <!-- Hero Section with Uploaded Aerial Café Render & Real Logo Crest -->
+    <section class="hero" id="hero">
+      <div class="hero-media">
+        <img src="assets/exterior-cafe.jpg" alt="Aerial golden-hour view of Bougainvillea Garden Cafe &amp; Bakes in Kollengode with bougainvillea hedges, EV charger, solar roof, string-lit garden courtyard, and emerald paddy fields" />
+      </div>
+      <div class="hero-scrim" aria-hidden="true"></div>
+
+      <div class="container hero-content">
+        <div class="hero-top-row">
+          <div class="hero-copy-col">
+            <span class="hero-eyebrow">Kollengode, Palakkad, Kerala</span>
+            <h1 class="hero-title">A garden pause, <em>served fresh.</em></h1>
+            <p class="hero-lead">A garden-led café and bakehouse overlooking the paddy fields &mdash; where honest coffee, warm bakes, and a shaded courtyard turn into an unhurried hour.</p>
+            <div class="hero-actions">
+              <a href="#menu" class="btn btn--paper">Explore the Menu</a>
+              <a href="#pause" class="btn btn--outline-light">The Garden Pause</a>
+            </div>
+          </div>
+
+          <div class="hero-crest-badge" aria-label="Bougainvillea Garden Café &amp; Bakes emblem">
+            <img src="assets/logo-web.png" alt="Bougainvillea Garden Café &amp; Bakes official logo crest" />
+          </div>
+        </div>
+
+        <div class="hero-meta-bar">
+          <div class="hero-meta-group">
+            <span class="hero-meta-item">
+              <span class="status-dot" id="statusDot" aria-hidden="true"></span>
+              <span id="openStatusText">Open daily &middot; 9:00 AM – 8:30 PM</span>
+            </span>
+            <span class="hero-meta-item">EV Charging &middot; Solar-Powered &middot; Ample Parking</span>
+          </div>
+          <a href="#story" class="scroll-cue">
+            <span>Slow down</span>
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="12" y1="5" x2="12" y2="19"></line><polyline points="19 12 12 19 5 12"></polyline></svg>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Brand Purpose & Four Guiding Principles -->
+    <section class="section" id="story">
+      <div class="container">
+        <div class="story-grid">
+          <div class="story-media reveal">
+            <div class="story-frame">
+              <img src="assets/pink-petal-latte.jpg" alt="Pink Petal Latte in clear fluted glass garnished with a dried rose petal beside warm stone saucer and bougainvillea blossoms" />
+            </div>
+            <aside class="story-card-note" aria-label="Brand feel">
+              <div class="story-card-label">A Little Unhurried</div>
+              <p>&ldquo;Make space for a gentler kind of everyday ritual.&rdquo;</p>
+            </aside>
+          </div>
+
+          <div class="story-copy reveal">
+            <span class="eyebrow">Our Purpose</span>
+            <h2 class="section-title">Where botanical charm meets everyday craft.</h2>
+            <p>Just off the road in Kollengode, lined with flowering pink bougainvillea hedges and warm rattan light, we built a calm stop for travellers and neighbours alike. Proper filter coffee, soft cardamom buns, and breeze drifting across the green paddy fields.</p>
+            <p>Drop by for a quick morning cup on a weekday, plug in your EV while you stretch your legs, or linger ninety unhurried minutes with family under string lights at dusk. Every detail is warm, simple, and made by hand.</p>
+            <div class="rose-rule" aria-hidden="true"><span></span><i></i><span></span></div>
+          </div>
+        </div>
+
+        <div class="principles-grid reveal">
+          <article class="principle-card">
+            <span class="principle-num principle-num--rose">01</span>
+            <h3 class="principle-title">Rooted in nature</h3>
+            <p class="principle-text">Botanical detail, used with restraint. Let the flower lead; leave room to breathe.</p>
+          </article>
+          <article class="principle-card">
+            <span class="principle-num principle-num--green">02</span>
+            <h3 class="principle-title">Made with care</h3>
+            <p class="principle-text">Honest craft and fresh ingredients from nearby farms. Human and tactile.</p>
+          </article>
+          <article class="principle-card">
+            <span class="principle-num principle-num--sage">03</span>
+            <h3 class="principle-title">Warmly welcoming</h3>
+            <p class="principle-text">Speak with generosity and ease. Refined, never formal or distant.</p>
+          </article>
+          <article class="principle-card">
+            <span class="principle-num principle-num--cocoa">04</span>
+            <h3 class="principle-title">Built to endure</h3>
+            <p class="principle-text">Clear hierarchy over decoration. Simple warmth that outlasts trends.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Three Zones of the Experience (Featuring Uploaded Interior Counter) -->
+    <section class="section section--paper-alt" id="zones">
+      <div class="container">
+        <div class="section-header reveal">
+          <div>
+            <span class="eyebrow">The Experience</span>
+            <h2 class="section-title">Three zones, each slower than the last.</h2>
+          </div>
+          <p class="section-lead">Step from the pink-awned bakery counter to the string-lit courtyard and paddy-view edge, letting the afternoon soften with each step.</p>
+        </div>
+
+        <div class="zones-grid reveal">
+          <article class="zone-card">
+            <div class="zone-img">
+              <img src="assets/interior-counter.jpg" alt="Bougainvillea Garden interior counter with blush-pink and deep green fluted paneling, woven pendant lamps, pastry glass display, and welcoming staff" />
+            </div>
+            <span class="zone-kicker">Zone 01 &middot; Arrive</span>
+            <h3 class="zone-title">Bakery &amp; Coffee Counter</h3>
+            <p class="zone-desc">Warm fluted wood, blush-pink pastry cases displaying whole cakes and fresh morning bakes, and our smiling team pouring right in front of you.</p>
+          </article>
+
+          <article class="zone-card">
+            <div class="zone-img">
+              <img src="assets/hero-arch.jpg" alt="Bougainvillea floral arch opening onto shaded garden tables and lush paddy fields" />
+            </div>
+            <span class="zone-kicker">Zone 02 &middot; Linger</span>
+            <h3 class="zone-title">Garden Courtyard</h3>
+            <p class="zone-desc">Eight airy round tables beneath warm festoon lights framed by pink bougainvillea hedges &mdash; calm, shaded, and never crowded.</p>
+          </article>
+
+          <article class="zone-card">
+            <div class="zone-img">
+              <img src="assets/verandah-toastie.jpg" alt="Pressed sourdough Clay-Tile Toastie with melted cheese and herbs alongside iced cold brew overlooking paddy fields" />
+            </div>
+            <span class="zone-kicker">Zone 03 &middot; Pause</span>
+            <h3 class="zone-title">Verandah &amp; Paddy View</h3>
+            <p class="zone-desc">Low light, open breeze, and green fields stretching toward the hills. The Garden Pause and warm savoury plates are best savoured here.</p>
+          </article>
+        </div>
+
+        <!-- Architectural Site Plan & Practical Amenities (Uploaded Top-Down Plan) -->
+        <div class="site-plan-grid reveal">
+          <button type="button" class="site-plan-frame gallery-tile" data-caption="Top-down layout of Bougainvillea Garden: front parking with EV bay, open bakehouse &amp; counter, string-lit courtyard seating, accessible ramp, and rear restrooms.">
+            <img src="assets/site-plan.jpg" alt="Top-down architectural floor plan of Bougainvillea Garden showing parking, bakery counter, kitchen, 8-table string-lit courtyard, ramp, and restrooms" />
+            <span class="site-plan-hint">Tap to zoom</span>
+          </button>
+
+          <div>
+            <span class="eyebrow">Thoughtfully Laid Out</span>
+            <h2 class="section-title">Designed for an easy roadside stop.</h2>
+            <p class="section-lead">Whether you are pulling in from Palakkad, Thrissur, or Coimbatore on a weekend drive, every practical comfort is built right into our layout.</p>
+
+            <div class="amenities-grid">
+              <div class="amenity-item">
+                <span class="amenity-dot" aria-hidden="true"></span>
+                <div>
+                  <span class="amenity-title">Car &amp; Bike Parking</span>
+                  <span class="amenity-sub">4 dedicated car bays &amp; 8 two-wheeler slots off the road</span>
+                </div>
+              </div>
+              <div class="amenity-item">
+                <span class="amenity-dot" aria-hidden="true"></span>
+                <div>
+                  <span class="amenity-title">EV Charging &amp; Solar Roof</span>
+                  <span class="amenity-sub">Top up your EV while you sip under rooftop solar power</span>
+                </div>
+              </div>
+              <div class="amenity-item">
+                <span class="amenity-dot" aria-hidden="true"></span>
+                <div>
+                  <span class="amenity-title">Accessible Courtyard Ramp</span>
+                  <span class="amenity-sub">Step-free entry straight into the string-lit garden</span>
+                </div>
+              </div>
+              <div class="amenity-item">
+                <span class="amenity-dot" aria-hidden="true"></span>
+                <div>
+                  <span class="amenity-title">Open-Air &amp; Covered Flow</span>
+                  <span class="amenity-sub">8 round courtyard tables framed by bougainvillea hedges</span>
+                </div>
+              </div>
+              <div class="amenity-item">
+                <span class="amenity-dot" aria-hidden="true"></span>
+                <div>
+                  <span class="amenity-title">Clean Restrooms</span>
+                  <span class="amenity-sub">Dedicated spotless washrooms tucked behind the garden</span>
+                </div>
+              </div>
+              <div class="amenity-item">
+                <span class="amenity-dot" aria-hidden="true"></span>
+                <div>
+                  <span class="amenity-title">Warm 2700K Lighting</span>
+                  <span class="amenity-sub">Gentle festoon bulbs &amp; bollards after dusk, no glare</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- The Garden Pause Signature Ritual (Deep Garden Green) -->
+    <section class="section section--green" id="pause">
+      <div class="container pause-grid">
+        <div class="pause-img-wrap reveal">
+          <img src="assets/garden-pause.jpg" alt="The Garden Pause wooden tray featuring filter coffee, pink-iced cardamom bun, seasonal figs and pear, bougainvillea bud vase, and small brass bell" />
+        </div>
+
+        <div class="reveal">
+          <span class="eyebrow">Signature Ritual</span>
+          <h2 class="section-title">The Garden Pause</h2>
+          <p class="section-lead">One quiet ritual guests travel for &mdash; and remember long after the drive home. Served unhurried on a warm wooden tray.</p>
+
+          <ul class="pause-list">
+            <li><span>01</span> Filter coffee or any signature garden drink</li>
+            <li><span>02</span> One warm bake straight from the morning tin</li>
+            <li><span>03</span> Fresh seasonal orchard fruit or a small sweet</li>
+            <li><span>04</span> A fresh bougainvillea bloom in a tiny glass vase</li>
+            <li><span>05</span> A small brass bell &mdash; ring when ready; staff never hover</li>
+          </ul>
+
+          <div class="pause-card-quote">
+            Each tray closes with a handwritten petal-pink card: &ldquo;Stay a little longer.&rdquo;
+          </div>
+
+          <div class="pause-actions">
+            <button type="button" class="btn btn--rose" id="addGardenPauseBtn">Add Garden Pause</button>
+            <span class="pause-price-note">Tray for one <strong>340</strong></span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive Menu Section (Exact 5 Sections · No ₹ Symbol in Price Column) -->
+    <section class="section" id="menu">
+      <div class="container">
+        <div class="section-header reveal">
+          <div>
+            <span class="eyebrow">The Menu</span>
+            <h2 class="section-title">Pressed like a page from the garden</h2>
+          </div>
+          <p class="section-lead">Five calm sections, carefully kept small so every cup and bake comes out fresh. Soft rose marks our signature favourites.</p>
+        </div>
+
+        <div class="menu-controls reveal">
+          <div class="menu-tabs" role="tablist" aria-label="Menu sections">
+            <button type="button" class="menu-tab active" role="tab" aria-selected="true" data-section="sip" id="tab-sip">
+              <span class="menu-tab-kicker">Sip</span>
+              <span class="menu-tab-name">Coffee &amp; Tea</span>
+            </button>
+            <button type="button" class="menu-tab" role="tab" aria-selected="false" data-section="cool" id="tab-cool">
+              <span class="menu-tab-kicker">Cool</span>
+              <span class="menu-tab-name">Garden Coolers</span>
+            </button>
+            <button type="button" class="menu-tab" role="tab" aria-selected="false" data-section="bake" id="tab-bake">
+              <span class="menu-tab-kicker">Bake</span>
+              <span class="menu-tab-name">The Bakehouse</span>
+            </button>
+            <button type="button" class="menu-tab" role="tab" aria-selected="false" data-section="plate" id="tab-plate">
+              <span class="menu-tab-kicker">Plate</span>
+              <span class="menu-tab-name">Light Plates</span>
+            </button>
+            <button type="button" class="menu-tab" role="tab" aria-selected="false" data-section="pause" id="tab-pause">
+              <span class="menu-tab-kicker">Pause</span>
+              <span class="menu-tab-name">Sets &amp; Cakes</span>
+            </button>
+          </div>
+
+          <button type="button" class="sig-toggle" id="sigOnlyToggle" aria-pressed="false">
+            <svg width="11" height="11" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2c3 0 5.5 3.8 5.5 7.8C17.5 14 15 18 12 21c-3-3-5.5-7-5.5-11.2C6.5 5.8 9 2 12 2z"/></svg>
+            <span>Signatures only</span>
+          </button>
+        </div>
+
+        <div class="menu-sheet reveal">
+          <div class="menu-sheet-head">
+            <h3 class="menu-sheet-title" id="menuSheetTitle">Sip · Coffee &amp; Tea</h3>
+            <span class="menu-sheet-note" id="menuSheetNote">Proper filter coffee and steady espresso, poured warm to order.</span>
+          </div>
+          <div class="menu-grid" id="menuGrid" role="tabpanel" aria-live="polite"></div>
+
+          <div class="menu-bundle-bar">
+            <span><strong>Drink + Bake pairing:</strong> Pair any coffee with a bake and save ₹25 automatically in your tray.</span>
+            <span>All prices shown without currency symbols, in INR.</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Petal Card Loyalty & Offerings Band (Sage Surface) -->
+    <section class="section section--sage" id="petal-card">
+      <div class="container">
+        <div class="petal-card-wrap reveal">
+          <div>
+            <span class="eyebrow">The Petal Card</span>
+            <h2 class="section-title">From the first scroll to the seventh petal.</h2>
+            <p class="section-lead">For teachers, regulars, and weekend returners: collect one petal stamp on every visit. Seven petals earn a complimentary filter coffee, served warm with our thanks.</p>
+          </div>
+
+          <div class="petal-card-visual" aria-label="Interactive Petal Card loyalty preview">
+            <div class="petal-card-top">
+              <span class="petal-card-brand">Bougainvillea Garden</span>
+              <span class="petal-card-label">Loyalty Card</span>
+            </div>
+            <div class="petal-stamps" id="petalStamps"></div>
+            <div class="petal-card-caption">
+              <span class="petal-status" id="petalStatus">4 / 7 petals · 3 away from a free filter coffee</span>
+              <span>Click to preview</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="offerings-grid reveal">
+          <article class="offering-item">
+            <div class="offering-kicker">Takeaway &amp; Packaging</div>
+            <h3 class="offering-title">Carry the garden home</h3>
+            <p class="offering-desc">Deep green lids on warm-paper sleeves, recyclable kraft bags, and white bakery boxes banded in pink with a dried flower sprig tied with twine.</p>
+          </article>
+          <article class="offering-item">
+            <div class="offering-kicker">Garden Saturdays</div>
+            <h3 class="offering-title">Live acoustic &amp; golden hour</h3>
+            <p class="offering-desc">Slow Saturday afternoons under the string lights with gentle acoustic music, warm Garden Pause trays, and sunset light across the paddy fields.</p>
+          </article>
+          <article class="offering-item">
+            <div class="offering-kicker">Occasions &amp; Cakes</div>
+            <h3 class="offering-title">Small gatherings, baked to order</h3>
+            <p class="offering-desc">Host birthdays, quiet celebrations, or intimate shoots in our garden. Pre-order whole rose-cardamom cakes and gift boxes ahead.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Moments Gallery (4-Tile Showcase Featuring Uploaded Renders + Food) -->
+    <section class="section" id="gallery">
+      <div class="container">
+        <div class="section-header reveal">
+          <div>
+            <span class="eyebrow">Photo Moments</span>
+            <h2 class="section-title">Corners made to linger in</h2>
+          </div>
+          <p class="section-lead">Tap any frame to look closer &mdash; our sunlit exterior, bakery counter, warm morning trays, and pink bougainvillea hedges.</p>
+        </div>
+
+        <div class="gallery-grid gallery-grid--4 reveal">
+          <button type="button" class="gallery-tile" data-caption="Bougainvillea Garden Café &amp; Bakes along the Kollengode paddy fields at golden hour.">
+            <img src="assets/exterior-cafe.jpg" alt="Aerial view of Bougainvillea Garden Cafe &amp; Bakes at golden hour" />
+            <span class="gallery-caption">Golden-hour view from the road</span>
+          </button>
+          <button type="button" class="gallery-tile" data-caption="Inside the bakery counter: warm fluted wood, blush-pink cake display, and woven pendant lights.">
+            <img src="assets/interior-counter.jpg" alt="Inside Bougainvillea Garden bakery and coffee counter" />
+            <span class="gallery-caption">The bakery &amp; coffee counter</span>
+          </button>
+          <button type="button" class="gallery-tile" data-caption="The Garden Pause tray — filter coffee, pink-iced cardamom bun, orchard fruit, and brass bell.">
+            <img src="assets/garden-pause.jpg" alt="Wooden Garden Pause tray on linen table" />
+            <span class="gallery-caption">The Garden Pause tray</span>
+          </button>
+          <button type="button" class="gallery-tile" data-caption="Warm morning bakehouse: cardamom buns with pink fruit icing, butter croissant, and rose tea cake.">
+            <img src="assets/bakehouse.jpg" alt="Fresh cardamom buns with pink icing, butter croissant, and rose tea cake" />
+            <span class="gallery-caption">Fresh from the bakehouse</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Visit & Dual Booking Card -->
+    <section class="section section--paper-alt" id="visit">
+      <div class="container visit-grid">
+        <div class="reveal">
+          <span class="eyebrow">Visit Us</span>
+          <h2 class="section-title">At city-café prices, without the city.</h2>
+
+          <div class="visit-block">
+            <div class="visit-label">Location</div>
+            <p class="visit-address">Bougainvillea Garden Café &amp; Bakes<br />Kollengode, Palakkad, Kerala 678506</p>
+            <div class="visit-links">
+              <span>Phone: <em>Add your number</em></span>
+              <span>Email: <em>Add your email</em></span>
+            </div>
+            <div class="drive-pills">
+              <span class="drive-pill">Palakkad &middot; ~45 min</span>
+              <span class="drive-pill">Thrissur &middot; ~1 hr 15</span>
+              <span class="drive-pill">Coimbatore &middot; ~1 hr 30</span>
+            </div>
+          </div>
+
+          <div class="visit-block">
+            <div class="visit-label">Opening Hours</div>
+            <ul class="hours-list">
+              <li class="hours-row"><span>Monday – Friday</span><span>9:00 AM – 8:30 PM</span></li>
+              <li class="hours-row"><span>Saturday – Sunday</span><span>8:30 AM – 9:00 PM</span></li>
+              <li class="hours-row"><span>Fresh Bakes Out</span><span>9:00 AM daily</span></li>
+              <li class="hours-row"><span>Garden Saturday Live</span><span>5:00 PM – 7:30 PM</span></li>
+            </ul>
+          </div>
+
+          <div class="map-card">
+            <svg class="map-svg" viewBox="0 0 560 220" role="img" aria-label="Stylized map of Bougainvillea Garden in Kollengode beside the paddy fields">
+              <rect width="560" height="220" fill="#e6dfd2" />
+              <rect x="28" y="24" width="185" height="98" rx="8" fill="#c7d4be" />
+              <line x1="28" y1="48" x2="213" y2="48" stroke="#b6c6ab" stroke-width="1.2" />
+              <line x1="28" y1="72" x2="213" y2="72" stroke="#b6c6ab" stroke-width="1.2" />
+              <line x1="28" y1="96" x2="213" y2="96" stroke="#b6c6ab" stroke-width="1.2" />
+              <text x="120" y="76" text-anchor="middle" font-size="11" fill="#23483c" font-family="sans-serif" letter-spacing="0.12em">PADDY FIELDS</text>
+              <path d="M0 156 L560 156" stroke="#fbf8f2" stroke-width="20" />
+              <path d="M0 156 L560 156" stroke="#d2c9ba" stroke-width="1" />
+              <path d="M358 0 L358 220" stroke="#fbf8f2" stroke-width="14" />
+              <text x="190" y="160" text-anchor="middle" font-size="10.5" fill="#55443a" font-family="sans-serif" letter-spacing="0.08em">KOLLENGODE ROAD</text>
+              <text x="358" y="88" text-anchor="middle" font-size="10" fill="#55443a" font-family="sans-serif" letter-spacing="0.08em" transform="rotate(-90 358 88)">TO PALAKKAD</text>
+              <text x="478" y="160" text-anchor="middle" font-size="10" fill="#6d5e54" font-family="sans-serif">TO POLLACHI &rarr;</text>
+              <rect x="292" y="114" width="52" height="22" rx="4" fill="#d8e0d3" />
+              <text x="318" y="129" text-anchor="middle" font-size="9.5" fill="#23483c" font-family="sans-serif">EV + Park</text>
+              <circle cx="246" cy="126" r="24" fill="rgba(201,83,120,0.18)" />
+              <circle cx="246" cy="126" r="9" fill="#c95378" stroke="#fffdf9" stroke-width="2.5" />
+              <rect x="172" y="86" width="148" height="26" rx="4" fill="#23483c" />
+              <text x="246" y="103" text-anchor="middle" font-size="10" font-weight="600" fill="#f6f1e7" font-family="sans-serif" letter-spacing="0.09em">BOUGAINVILLEA</text>
+            </svg>
+            <div class="map-footer">
+              <span>Clean restrooms &middot; EV charging &middot; Accessible ramp</span>
+              <button type="button" class="copy-btn" id="copyAddrBtn">Copy address</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Dual Booking Card -->
+        <div class="booking-card reveal">
+          <div class="booking-tabs" role="tablist" aria-label="Booking options">
+            <button type="button" class="booking-tab active" role="tab" aria-selected="true" data-mode="table">Reserve a Table</button>
+            <button type="button" class="booking-tab" role="tab" aria-selected="false" data-mode="cake">Cake &amp; Occasions</button>
+          </div>
+
+          <!-- Table Panel -->
+          <div id="tableFormPanel">
+            <h3 class="booking-title">Save a quiet corner</h3>
+            <p class="booking-sub">We hold tables for 15 minutes. Walk-ins are warmly welcomed whenever a courtyard seat is free.</p>
+
+            <form id="tableForm" novalidate>
+              <div class="form-grid">
+                <div class="form-group">
+                  <label class="form-label" for="resDate">Date</label>
+                  <input type="date" id="resDate" class="form-input" required />
+                </div>
+
+                <div class="form-group">
+                  <span class="form-label">Guests</span>
+                  <div class="stepper" role="group" aria-label="Number of guests">
+                    <button type="button" class="stepper-btn" id="guestDec" aria-label="Decrease guests">&minus;</button>
+                    <span class="stepper-val" id="guestCountVal">2</span>
+                    <button type="button" class="stepper-btn" id="guestInc" aria-label="Increase guests">+</button>
+                  </div>
+                </div>
+
+                <div class="form-group form-group--full">
+                  <span class="form-label">Preferred Time</span>
+                  <div class="chip-grid" role="group" aria-label="Time slots">
+                    <button type="button" class="choice-btn" data-slot="9:00 AM">9:00 AM</button>
+                    <button type="button" class="choice-btn active" data-slot="10:00 AM">10:00 AM</button>
+                    <button type="button" class="choice-btn" data-slot="12:30 PM">12:30 PM</button>
+                    <button type="button" class="choice-btn" data-slot="4:00 PM">4:00 PM</button>
+                    <button type="button" class="choice-btn" data-slot="5:30 PM">5:30 PM</button>
+                    <button type="button" class="choice-btn" data-slot="6:45 PM">6:45 PM</button>
+                  </div>
+                </div>
+
+                <div class="form-group form-group--full">
+                  <span class="form-label">Garden Zone</span>
+                  <div class="chip-grid" role="group" aria-label="Zone preference">
+                    <button type="button" class="choice-btn active" data-zone="Garden Courtyard">Courtyard</button>
+                    <button type="button" class="choice-btn" data-zone="Bakery Counter">Counter</button>
+                    <button type="button" class="choice-btn" data-zone="Paddy Edge">Paddy Edge</button>
+                  </div>
+                </div>
+
+                <div class="form-group form-group--full">
+                  <label class="checkbox-row">
+                    <input type="checkbox" id="resPauseCheck" checked />
+                    <span>Have <strong>The Garden Pause</strong> tray waiting at our table</span>
+                  </label>
+                </div>
+
+                <div class="form-group">
+                  <label class="form-label" for="resName">Your Name</label>
+                  <input type="text" id="resName" class="form-input" placeholder="e.g. Lakshmi Nair" required />
+                </div>
+
+                <div class="form-group">
+                  <label class="form-label" for="resContact">WhatsApp or Email</label>
+                  <input type="text" id="resContact" class="form-input" placeholder="Your WhatsApp or email" required />
+                </div>
+              </div>
+
+              <div class="form-error" id="tableError" role="alert"></div>
+              <button type="submit" class="btn btn--green btn--full">Request Table</button>
+            </form>
+          </div>
+
+          <!-- Cake / Occasion Panel -->
+          <div id="cakeFormPanel" style="display:none;">
+            <h3 class="booking-title">Pre-order bakes &amp; gatherings</h3>
+            <p class="booking-sub">Whole cakes, tied gift boxes, birthdays, or intimate shoots in the garden. Please allow 24 hours for custom cakes.</p>
+
+            <form id="cakeForm" novalidate>
+              <div class="form-grid">
+                <div class="form-group form-group--full">
+                  <label class="form-label" for="cakeItem">What would you like?</label>
+                  <select id="cakeItem" class="form-select">
+                    <option>Rose Cardamom Whole Cake (950)</option>
+                    <option>Seasonal Fruit Whole Cake (950)</option>
+                    <option>Garden Gift Box · 6 Assorted Bakes (680)</option>
+                    <option>Birthday or Small Garden Gathering</option>
+                    <option>Morning Shoot in the Garden</option>
+                  </select>
+                </div>
+
+                <div class="form-group">
+                  <label class="form-label" for="cakeDate">Preferred Date</label>
+                  <input type="date" id="cakeDate" class="form-input" required />
+                </div>
+
+                <div class="form-group">
+                  <label class="form-label" for="cakeName">Your Name</label>
+                  <input type="text" id="cakeName" class="form-input" placeholder="e.g. Arun Menon" required />
+                </div>
+
+                <div class="form-group form-group--full">
+                  <label class="form-label" for="cakeContact">WhatsApp Number or Email</label>
+                  <input type="text" id="cakeContact" class="form-input" placeholder="Your WhatsApp or email" required />
+                </div>
+
+                <div class="form-group form-group--full">
+                  <label class="form-label" for="cakeNotes">Message / Note for the Bakery</label>
+                  <textarea id="cakeNotes" class="form-textarea" placeholder="Inscription, flavour tweak, guest count..."></textarea>
+                </div>
+              </div>
+
+              <div class="form-error" id="cakeError" role="alert"></div>
+              <button type="submit" class="btn btn--rose btn--full">Send Pre-Order Request</button>
+            </form>
+          </div>
+
+          <!-- Confirmation -->
+          <div class="confirm-box" id="bookingConfirm" style="display:none;" aria-live="polite">
+            <div class="confirm-circle">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+            </div>
+            <h4 id="confirmHeading" style="font-size:1.85rem;margin-bottom:0.4rem;">We’ll save your table</h4>
+            <p id="confirmDetails" style="font-size:0.92rem;color:var(--cocoa);margin:0;"></p>
+            <div class="confirm-ref" id="confirmRefCode">BG-0000</div>
+            <p id="confirmSubnote" style="font-size:0.78rem;color:var(--cocoa-muted);margin:0 0 1.4rem;"></p>
+            <button type="button" class="btn btn--outline btn--sm" id="newBookingBtn">Make another request</button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer with Real Uploaded Logo Crest -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-crest-wrap">
+            <img src="assets/logo-web.png" alt="Bougainvillea Garden Café &amp; Bakes crest" class="footer-crest-img" />
+            <div>
+              <div class="brand-wordmark" style="color:var(--warm-paper);font-size:1.28rem;">Bougainvillea</div>
+              <div class="brand-subline" style="color:var(--ink-on-green-muted)">Garden &middot; Café &amp; Bakes</div>
+            </div>
+          </div>
+          <p class="footer-about">A welcoming garden pause, served fresh and made by hand beside the paddy fields of Kollengode.</p>
+        </div>
+
+        <div>
+          <h4 class="footer-col-title">Wander</h4>
+          <ul class="footer-links">
+            <li><a href="#story">Our Story</a></li>
+            <li><a href="#zones">The Space</a></li>
+            <li><a href="#pause">The Garden Pause</a></li>
+            <li><a href="#menu">The Menu</a></li>
+            <li><a href="#petal-card">Petal Card</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="footer-col-title">Reach Us</h4>
+          <ul class="footer-links">
+            <li><a href="#visit">Phone (to be added)</a></li>
+            <li><a href="#visit">Email (to be added)</a></li>
+            <li><a href="#visit">Kollengode, Palakkad</a></li>
+            <li><a href="#visit">Cake Pre-Orders</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="footer-col-title">Weekly Garden Note</h4>
+          <p style="font-size:0.84rem;color:var(--ink-on-green-muted);margin:0;">Seasonal loaves, Garden Saturday acoustic sets, and quiet morning reminders.</p>
+          <form class="news-form" id="newsForm" novalidate>
+            <input type="text" id="newsInput" class="news-input" placeholder="Email or WhatsApp" aria-label="Email or WhatsApp for weekly notes" />
+            <button type="submit" class="btn btn--rose btn--sm">Join</button>
+          </form>
+          <div class="news-msg" id="newsMsg" aria-live="polite"></div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>&copy; 2026 Bougainvillea Garden Café &amp; Bakes. All rights reserved.</span>
+        <span>A garden pause, served fresh. &middot; Kollengode, Kerala</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Order Tray Slide-Over Drawer -->
+  <div class="drawer-backdrop" id="drawerBackdrop"></div>
+  <aside class="bag-drawer" id="bagDrawer" aria-label="Order tray" aria-hidden="true">
+    <div class="drawer-header">
+      <h3 class="drawer-title">Your Garden Tray</h3>
+      <button type="button" class="close-btn" id="drawerClose" aria-label="Close tray">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
+      </button>
+    </div>
+    <div class="drawer-body" id="drawerBody"></div>
+    <div class="drawer-footer" id="drawerFooter" style="display:none;">
+      <div class="bundle-savings" id="bundleSavings"></div>
+      <div class="pickup-row">
+        <label for="pickupWindow">When are you visiting?</label>
+        <select id="pickupWindow" class="pickup-select">
+          <option value="In 15–20 minutes">In 15–20 minutes</option>
+          <option value="In 45 minutes">In 45 minutes</option>
+          <option value="This evening (5 PM)">This evening (5 PM)</option>
+          <option value="Takeaway today">Takeaway today</option>
+        </select>
+      </div>
+      <div class="summary-row"><span>Subtotal</span><span id="bagSubtotal">₹0</span></div>
+      <div class="summary-row" id="discountRow" style="display:none;color:var(--rose-dark);"><span>Drink + bake pairing</span><span id="bagDiscount">−₹0</span></div>
+      <div class="summary-row summary-row--total"><span>Total</span><span id="bagTotal">₹0</span></div>
+      <button type="button" class="btn btn--green btn--full" id="placeOrderBtn">Confirm Tray Order</button>
+    </div>
+  </aside>
+
+  <!-- Lightbox Modal -->
+  <div class="lightbox" id="lightbox" aria-hidden="true" role="dialog" aria-label="Photo preview">
+    <button type="button" class="lightbox-close" id="lightboxClose" aria-label="Close preview">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
+    </button>
+    <img src="" alt="" class="lightbox-img" id="lightboxImg" />
+    <p class="lightbox-caption" id="lightboxCaption"></p>
+  </div>
+
+  <!-- Toast -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
